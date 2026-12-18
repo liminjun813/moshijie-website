@@ -1,0 +1,90 @@
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#F4F7FB;color:#1a2233;max-width:480px;margin:0 auto;padding-bottom:80px;font-size:16px}
+/* 渐变hero */
+.hero{position:relative;padding:48px 24px 56px;background:linear-gradient(135deg,#1890FF 0%,#3E9BFF 55%,#5EB6FF 100%);border-radius:0 0 32px 32px;overflow:hidden}
+.hero::before{content:"";position:absolute;width:260px;height:260px;background:rgba(255,122,0,.28);border-radius:50%;filter:blur(70px);right:-60px;top:-40px}
+.hero::after{content:"";position:absolute;width:200px;height:200px;background:rgba(255,255,255,.18);border-radius:50%;filter:blur(60px);left:-50px;bottom:-80px}
+.hero .brand{font-size:13px;font-weight:700;color:rgba(255,255,255,.85);letter-spacing:4px}
+.hero h1{font-size:36px;font-weight:900;color:#fff;line-height:1.3;margin-top:12px;letter-spacing:1px}
+.hero h1 .grad{background:linear-gradient(90deg,#FFD34D,#FF9D2E);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{font-size:15px;color:rgba(255,255,255,.92);margin-top:12px;line-height:1.7;font-weight:500}
+/* 悬浮活动卡 */
+.hotcard{margin:-34px 20px 0;position:relative;z-index:2;background:#fff;border-radius:20px;padding:22px 20px;box-shadow:0 12px 32px rgba(24,80,180,.18)}
+.hotcard .badge{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(90deg,#FF7A00,#FFA149);color:#fff;font-size:12px;font-weight:800;padding:5px 14px;border-radius:20px}
+.hotcard h2{font-size:24px;font-weight:900;margin-top:10px;line-height:1.35}
+.hotcard h2 span{color:#FF7A00}
+.hotcard p{font-size:14px;color:#64748B;line-height:1.75;margin-top:8px}
+.hotcard .nums{display:flex;gap:10px;margin-top:14px}
+.hotcard .nums div{flex:1;background:#F4F7FB;border-radius:14px;padding:12px 6px;text-align:center}
+.hotcard .nums .n{font-size:22px;font-weight:900;color:#1890FF}
+.hotcard .nums .t{font-size:11px;color:#64748B;margin-top:3px;font-weight:600}
+/* 通用分区 */
+.sec{margin:30px 20px 0}
+.sec-t{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:14px}
+.sec-t h3{font-size:20px;font-weight:900}
+.sec-t a{font-size:13px;color:#1890FF;font-weight:700;text-decoration:none}
+/* 服务网格 */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sv{background:#fff;border-radius:18px;padding:18px 16px;box-shadow:0 4px 18px rgba(20,60,120,.08)}
+.sv .ic{width:42px;height:42px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:21px;margin-bottom:10px}
+.sv b{font-size:16px;font-weight:800;display:block}
+.sv p{font-size:12px;color:#64748B;margin-top:5px;line-height:1.6}
+/* 课程横滑卡 */
+.scroll{display:flex;gap:12px;overflow-x:auto;padding:2px 20px 8px;margin:0 -20px;scrollbar-width:none}
+.scroll::-webkit-scrollbar{display:none}
+.cls{min-width:210px;background:#fff;border-radius:18px;padding:18px;box-shadow:0 4px 18px rgba(20,60,120,.08);text-decoration:none;color:inherit}
+.cls .tag{font-size:10px;font-weight:800;color:#1890FF;background:#E8F3FF;display:inline-block;padding:3px 10px;border-radius:10px}
+.cls b{font-size:15px;font-weight:800;display:block;margin-top:9px;line-height:1.45}
+.cls p{font-size:12px;color:#64748B;margin-top:6px;line-height:1.6}
+/* 免费服务条 */
+.free{margin:14px 20px 0;background:linear-gradient(120deg,#111827,#1E2A44);border-radius:20px;padding:22px 20px;color:#fff}
+.free h3{font-size:19px;font-weight:900}
+.free h3 span{background:linear-gradient(90deg,#FFD34D,#FF9D2E);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.free p{font-size:13px;color:rgba(255,255,255,.75);margin-top:8px;line-height:1.7}
+/* 地址卡 */
+.addr{margin:30px 20px 0;background:#fff;border-radius:20px;padding:20px;box-shadow:0 4px 18px rgba(20,60,120,.08)}
+.addr .row{display:flex;gap:12px;align-items:flex-start;padding:10px 0}
+.addr .row+.row{border-top:1px solid #F1F5F9}
+.addr .ic{font-size:18px;width:36px;height:36px;background:#F0F6FF;border-radius:11px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.addr b{font-size:14px;font-weight:800}
+.addr p{font-size:13px;color:#64748B;margin-top:2px}
+/* 按钮 */
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(90deg,#FF7A00,#FF9D2E);color:#fff;border-radius:16px;padding:15px 0;font-size:16px;font-weight:800;text-decoration:none;margin:22px 20px 0;box-shadow:0 8px 22px rgba(255,122,0,.35)}
+.btn.blue{background:linear-gradient(90deg,#1890FF,#4CA6FF);box-shadow:0 8px 22px rgba(24,144,255,.35)}
+/* 底栏CTA */
+.cta-fix{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid rgba(0,0,0,.06);display:flex;padding:10px 14px 12px;gap:10px;z-index:99}
+.cta-fix .btn{flex:1;margin:0;border-radius:14px;padding:12px 0;box-shadow:none}
+.btn-call{background:#fff;color:#1890FF;border:1.5px solid #1890FF}
+.btn-wx{background:linear-gradient(90deg,#FF7A00,#FF9D2E);color:#fff}
+/* 弹窗/吐司(保留) */
+.mask{display:none;position:fixed;inset:0;background:rgba(15,25,45,.5);z-index:100;align-items:center;justify-content:center;backdrop-filter:blur(4px)}
+.mask.show{display:flex}
+.pop{background:#fff;border-radius:22px;padding:28px 24px;width:80%;text-align:center}
+.pop h4{font-size:19px;font-weight:900}
+.pop .wx{font-size:24px;font-weight:900;color:#1890FF;background:#F0F6FF;border-radius:14px;padding:14px;margin:14px 0}
+.pop button{margin-top:6px;background:linear-gradient(90deg,#FF7A00,#FF9D2E);color:#fff;border:0;border-radius:14px;padding:13px 40px;font-size:16px;font-weight:800;width:100%}
+.pop .tip{font-size:12px;color:#94A3B8;margin-top:12px}
+.toast{position:fixed;top:45%;left:50%;transform:translate(-50%,-50%);background:rgba(15,25,45,.8);color:#fff;padding:12px 24px;border-radius:12px;font-size:14px;display:none;z-index:200}
+footer{text-align:center;font-size:12px;color:#94A3B8;padding:20px 0 10px}
+/* ---- v5.1 动效 ---- */
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hero h1{animation:fadeUp .7s ease both}
+.hero p{animation:fadeUp .7s .15s ease both}
+.hero .brand{animation:fadeUp .7s .05s ease both}
+.hero::before{animation:floaty 7s ease-in-out infinite}
+.hero::after{animation:floaty 9s 1s ease-in-out infinite}
+.hotcard{animation:fadeUp .8s .25s ease both}
+.sec,.free,.addr,.btn{animation:fadeUp .8s ease both}
+.hotcard .badge{position:relative;overflow:hidden}
+.hotcard .badge::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.5) 50%,transparent 70%);background-size:200% 100%;animation:shimmer 2.6s linear infinite}
+/* 数字滚动感:入场放大回弹 */
+@keyframes popN{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.12)}100%{transform:scale(1);opacity:1}}
+.hotcard .nums .n{animation:popN .6s .5s ease both;display:inline-block}
+/* hero光带扫过 */
+.hero{position:relative}
+.hero .sweep{position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.14) 50%,transparent 60%);background-size:250% 100%;animation:shimmer 5s linear infinite;pointer-events:none}
+/* 卡片按压反馈 */
+.sv:active,.cls:active,.hotcard:active{transform:scale(.97);transition:transform .12s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
